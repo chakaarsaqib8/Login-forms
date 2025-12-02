@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Firebase Form</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .container {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            width: 350px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+        input, button {
+            width: 90%;
+            padding: 10px;
+            margin: 8px 0;
+        }
+        button {
+            background: dodgerblue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background: royalblue;
+        }
+       
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h3>Register</h3>
+        <input type="text" id="name" placeholder="Enter Name" />
+        <input type="email" id="email" placeholder="Enter Email" />
+        <button onclick="saveData()">Submit</button>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
